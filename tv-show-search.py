@@ -111,8 +111,8 @@ def search(show):
     return search_list
 
 @main.command()
-@click.option("--show", "-s")
-@click.option("--number", "-n", default=0)
+@click.option("--show", "-s", required=True)
+@click.option("--number", "-n", default=0, required=True)
 def similar(show, number):
     api_key = '***REMOVED***'
     query = urllib.parse.quote(show)
